@@ -1,0 +1,6 @@
+{
+  "name": "明奇营运Vigio",
+  "description": "明奇营运Vigio - 智能化零售供应链与营运协同管理系统原型",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
